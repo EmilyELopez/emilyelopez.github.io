@@ -29,5 +29,19 @@
     }
   },
 
-  "remoteUser": "vscode"
+  "remoteUser": "vscode",
+  "forwardPorts": [8080, 35729],
+"portsAttributes": {
+    "8080": {
+        "label": "Jekyll Website",
+        "onAutoForward": "openBrowser"
+    },
+    "35729": {
+        "label": "Jekyll LiveReload",
+        "onAutoForward": "silent"
+    }
+},
+"otherPortsAttributes": {
+    "onAutoForward": "ignore"
+}
 }
